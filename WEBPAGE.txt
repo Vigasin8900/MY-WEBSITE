@@ -1,0 +1,38 @@
+
+<html>
+<head>
+    <title>My Personal Web Page</title>
+</head>
+
+<body style="background-color: lightblue;">
+
+    <!-- Headings -->
+    <h1>Richard Tetteh</h1>
+    <h2>School: Koforidua Technical Institute </h2>
+    <h3>Class: DBS IT</h3>
+    <h4>Favorite Subject: Information Technology</h4>
+    <h5>Hobbies: Reading, Playing Football, Listening to Music</h5>
+    <h6>Favorite Food: Jollof Rice and Chicken</h6>
+
+    <!-- Paragraphs -->
+    <p>
+        My name is Richard Tetteh. I am a student who is passionate about learning new things,
+        especially in the field of technology. I enjoy improving my skills and exploring
+        how computers work in everyday life.
+    </p>
+
+    <p>
+        I come from a supportive and loving family. My family always encourages me to work
+        hard in school and to be disciplined in everything I do. They inspire me to become
+        a better person and achieve my dreams.
+    </p>
+
+    <p>
+        My school life is exciting and full of learning opportunities. I enjoy attending
+        classes, especially ICT lessons, where I learn about computers and programming.
+        In the future, I want to become a successful software developer and create useful
+        applications that can help people.
+    </p>
+
+</body>
+</html>
