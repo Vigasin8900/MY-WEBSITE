@@ -1,0 +1,145 @@
+1.Index.html (HomePage)
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home</title>
+</head>
+<body style="background-color: lightblue;">
+
+<!-- Navigation -->
+<h2>
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="services.html">Services</a> |
+<a href="contact.html">Contact</a>
+</h2>
+
+<hr>
+
+<!-- Content -->
+<h1>Welcome to My Website</h1>
+<h3>Your one-stop place for quality services</h3>
+
+<p>This is the <b>home page</b> of my professional website.</p>
+<p><i>We provide the best solutions for your needs.</i></p>
+
+<hr>
+
+<h4>Latest News</h4>
+<p>
+Visit <a href="https://techcrunch.com" target="_blank">TechCrunch</a>
+for tech updates.
+</p>
+
+</body>
+</html>
+
+
+1. about me html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About</title>
+</head>
+<body style="background-color: lightgreen;">
+
+<!-- Navigation -->
+<h2>
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="services.html">Services</a> |
+<a href="contact.html">Contact</a>
+</h2>
+
+<hr>
+
+<h1>About Us</h1>
+<h3>Who We Are</h3>
+
+<p>We are a <b>professional team</b> offering quality services.</p>
+<p><i>Our mission is to deliver excellence.</i></p>
+
+<hr>
+
+<h4>Our Values</h4>
+<pre>
+Integrity
+Hard Work
+Innovation
+</pre>
+
+</body>
+</html>
+
+
+3.services.html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Services</title>
+</head>
+<body style="background-color: lightyellow;">
+
+<!-- Navigation -->
+<h2>
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="services.html">Services</a> |
+<a href="contact.html">Contact</a>
+</h2>
+
+<hr>
+
+<h1>Our Services</h1>
+<h3>What We Offer</h3>
+
+<p><b>Web Development</b></p>
+<p><i>We build modern websites.</i></p>
+
+<p><b>IT Support</b></p>
+<p><i>We solve technical problems.</i></p>
+
+</body>
+</html>
+
+
+4.contact html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact</title>
+</head>
+<body style="background-color: lightcoral;">
+
+<!-- Navigation -->
+<h2>
+<a href="index.html">Home</a> |
+<a href="about.html">About</a> |
+<a href="services.html">Services</a> |
+<a href="contact.html">Contact</a>
+</h2>
+
+<hr>
+
+<h1>Contact Us</h1>
+<h3>Get in Touch</h3>
+
+<p><b>Email:</b> dcleaker89@yahoo.com</p>
+<p><b>Phone:</b> +233 597444914</p>
+
+<hr>
+
+<h4>Office Address</h4>
+<pre>
+Koforidua,
+Ghana
+Digital Street
+819
+</pre>
+
+</body>
+</html>
